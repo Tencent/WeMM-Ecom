@@ -4,12 +4,12 @@
   <b>Multimodal Foundation Models for E-Commerce and General Visual-Language Understanding</b>
 </p>
 
+
 <p align="center">
-  <a href="https://huggingface.co/collections/tencent/wemm-ecom">🤗 Hugging Face</a> &nbsp;·&nbsp;
-  <a href="https://arxiv.org/abs/2611.30662">📑 arXiv</a> &nbsp;·&nbsp;
-  <a href="assets/WeMM_Ecom_tech_report.pdf">📄 Technical Report</a> &nbsp;·&nbsp;
-  <a href="docs/serving.md">🚀 Serving Guide</a> &nbsp;·&nbsp;
-  <a href="LICENSE">⚖️ Apache-2.0</a>
+<a href="https://huggingface.co/collections/tencent/wemm-ecom"><img src="https://img.shields.io/badge/Hugging%20Face-Model%20Collection-FFD21E?logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face model collection"></a>
+<a href="https://modelscope.cn/collections/WeChat-Vision/WeMM-Ecom"><img src="https://img.shields.io/badge/ModelScope-Model%20Collection-624aff?logo=modelscope&amp;logoColor=white" alt="ModelScope model collection"></a>
+<a href="https://arxiv.org/abs/2611.30662"><img src="https://img.shields.io/badge/arXiv-Paper-B31B1B?logo=arxiv&amp;logoColor=white" alt="arXiv paper"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-0969DA?logo=apache&amp;logoColor=white" alt="Apache 2.0 license"></a>
 </p>
 
 <p align="center">
